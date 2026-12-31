@@ -423,6 +423,31 @@
   .entry-done .done-actions{display:grid;gap:12px;margin-top:24px}
   .entry-done .done-actions .btn{width:100%}
 
+  /* ===== 細めのスマホ幅（375px〜430px）で折り返しが崩れないよう調整 ===== */
+  @media (max-width:430px){
+    .hero h1{font-size:clamp(25px,6.9vw,30px)}
+    .hero .sub{font-size:min(16px,3.5vw)}
+    .sec-head h2{font-size:clamp(20.5px,5.75vw,25px)}
+    .worries .one{font-size:min(15px,3.45vw)}
+    .body-text{font-size:min(15px,3.65vw)}
+    .recommend li{font-size:min(15.5px,4vw)}
+    .recommend li .one{font-size:min(15px,3.78vw)}
+    .stats-note{font-size:min(15px,3.95vw)}
+    .event-next{padding:30px 22px}
+    .rule .one{font-size:min(15px,3.45vw)}
+    .voice{padding:24px 22px}
+    .voice blockquote{font-size:15.5px}
+    .voices-note{font-size:min(13.5px,3.05vw)}
+    .organizer{padding:30px 22px}
+    .organizer .msg{font-size:min(15.5px,4.05vw)}
+    .faq summary{padding:16px}
+    .faq .a{font-size:min(15px,3.9vw)}
+    .apply-card{padding:26px 22px}
+    .apply-card p{font-size:15px}
+    footer .foot-sub{font-size:min(13.5px,3.55vw)}
+    .bottom-cta a{font-size:15px;padding:10px 4px}
+  }
+
   /* ===== PC表示（900px以上のみ。スマホ表示は変更しない） ===== */
   @media (min-width:900px){
     body{padding-bottom:124px}
@@ -772,7 +797,7 @@
     <div class="voices">
       <article class="voice">
         <p class="stars" role="img" aria-label="星5つ評価">★★★★★</p>
-        <blockquote><span class="ln">「とても楽しい時間を過ごせました。</span><span class="ln">主催者の方が上手く話題をふってくださり、</span><span class="ln">初参加で緊張しながらも</span><span class="ln">徐々に慣れていくことができました。</span><span class="ln">色んな人と飲んでみたい！という方に</span><span class="ln">ぴったりだと思います。」</span></blockquote>
+        <blockquote><span class="ln">「とても楽しい時間を過ごせました。</span><span class="ln">主催者の方が上手く</span><span class="ln">話題をふってくださり、</span><span class="ln">初参加で緊張しながらも</span><span class="ln">徐々に慣れていくことができました。</span><span class="ln">色んな人と飲んでみたい！という方に</span><span class="ln">ぴったりだと思います。」</span></blockquote>
         <p class="who">愛知時代の参加者</p>
       </article>
       <article class="voice">
@@ -811,7 +836,7 @@
       <div class="msg">
         <p><span class="ln">はじめまして。</span><span class="ln one">Village主催のだいちゃんです！</span></p>
         <p><span class="ln">愛知でVillageを立ち上げて、約2年間、</span><span class="ln">飲み会を中心に</span><span class="ln">いろんなイベントをしてきました。</span><span class="ln" style="margin-top:10px">きっかけは単純で、</span><span class="ln">「職場だけの人間関係じゃなくて、</span><span class="ln">もっといろんな人と交流したいな」</span><span class="ln">と思ったことです。</span></p>
-        <p><span class="ln">2027年に熊本へ引っ越すことになったので</span><span class="ln">「せっかくだから熊本でもやろう！」と</span><span class="ln one">思って、また募集を始めました。</span></p>
+        <p><span class="ln">2027年に熊本へ</span><span class="ln">引っ越すことになったので</span><span class="ln">「せっかくだから熊本でもやろう！」と</span><span class="ln one">思って、また募集を始めました。</span></p>
         <p><span class="ln">Villageは、気軽に参加できる雰囲気を</span><span class="ln">大事にしています。</span><span class="ln">一人参加でも全然OKです。</span><span class="ln">気になったら、ぜひ一度</span><span class="ln">遊びに来てみてください！</span></p>
       </div>
     </div>
@@ -832,7 +857,7 @@
       </details>
       <details>
         <summary><span class="q-mark">Q</span><span><span class="nb">参加費は</span><span class="nb">いくらですか？</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
-        <div class="a"><span class="a-mark">A</span><p><span class="ln">イベントにより異なります。</span><span class="ln">（例：飲み会は2,000円〜5,000円など）</span><span class="ln">参加費には運営費も含まれており、</span><span class="ln">SNS運営やキャンセル料の補填などに充てます。</span></p></div>
+        <div class="a"><span class="a-mark">A</span><p><span class="ln">イベントにより異なります。</span><span class="ln">（例：飲み会は</span><span class="ln">2,000円〜5,000円など）</span><span class="ln">参加費には運営費も含まれており、</span><span class="ln">SNS運営やキャンセル料の</span><span class="ln">補填などに充てます。</span></p></div>
       </details>
       <details>
         <summary><span class="q-mark">Q</span><span><span class="nb">どんな人が</span><span class="nb">参加していますか？</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
@@ -844,11 +869,11 @@
       </details>
       <details>
         <summary><span class="q-mark">Q</span><span><span class="nb">キャンセルは</span><span class="nb">できますか？</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
-        <div class="a"><span class="a-mark">A</span><p><span class="ln">お店のキャンセルポリシーに準じます。</span><span class="ln">イベントの詳細にも記載しています。</span><span class="ln">当日の無断キャンセルは</span><span class="ln">ご遠慮ください。</span></p></div>
+        <div class="a"><span class="a-mark">A</span><p><span class="ln">お店の</span><span class="ln">キャンセルポリシーに準じます。</span><span class="ln">イベントの詳細にも記載しています。</span><span class="ln">当日の無断キャンセルは</span><span class="ln">ご遠慮ください。</span></p></div>
       </details>
       <details>
         <summary><span class="q-mark">Q</span><span><span class="nb">愛知では</span><span class="nb">どのような活動を</span><span class="nb">していましたか？</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
-        <div class="a"><span class="a-mark">A</span><p><span class="ln">飲み会イベントを定期的に</span><span class="ln">行っていました。</span><span class="ln">ボウリング、ランチ、猫カフェ、映画、</span><span class="ln">ボードゲーム、BBQ、謎解きなど、</span><span class="ln">地域イベントへの参加も行っていました。</span></p></div>
+        <div class="a"><span class="a-mark">A</span><p><span class="ln">飲み会イベントを定期的に</span><span class="ln">行っていました。</span><span class="ln">ボウリング、ランチ、</span><span class="ln">猫カフェ、映画、</span><span class="ln">ボードゲーム、BBQ、謎解きなど、</span><span class="ln">地域イベントへの参加も</span><span class="ln">行っていました。</span></p></div>
       </details>
       <details>
         <summary><span class="q-mark">Q</span><span><span class="nb">申込方法を</span><span class="nb">教えてください。</span></span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
